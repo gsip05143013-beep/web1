@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARDLORE App Edition</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <div class="app-frame">
+            <header class="app-header">
+                <div class="app-top-row">
+                    <img src="../assets/logo/logo.png" alt="CARDLORE Logo" class="app-logo">
+                    <div class="app-title-group">
+                        <span class="app-title">CARDLORE</span>
+                        <span class="app-subtitle">Mobile Command Center</span>
+                    </div>
+                    <div class="app-header-actions">
+                        <button id="loginBtn" class="auth-btn app-login-btn">Log in</button>
+                        <span id="userInfo" class="user-info" style="display: none;">
+                            <span id="username">player</span> • Online
+                            <button id="logoutBtn" class="auth-btn app-logout-btn">Logout</button>
+                        </span>
+                    </div>
+                </div>
+                <div class="app-status-row">
+                    <span class="status-pill">Rank: Bronze</span>
+                    <span class="status-pill">Guild: Ember</span>
+                    <span class="status-pill">Online</span>
+                </div>
+            </header>
+
+            <main class="app-body">
+                <section class="app-card app-welcome-card" id="home">
+                    <div class="app-stack">
+                        <div>
+                            <h1>Enter the Digital Realm</h1>
+                            <p>Open your deck, summon your champions, and lead your faction to victory.</p>
+                        </div>
+                        <div class="app-actions">
+                            <button class="hero-btn primary">Start Adventure</button>
+                            <button class="hero-btn secondary">Watch Trailer</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="app-card cards-block" id="cards">
+                    <div class="section-header">
+                        <div>
+                            <h2>Card Deck</h2>
+                            <p>Scroll through your champions and filter by faction.</p>
+                        </div>
+                        <button class="chip">Deck Overview</button>
+                    </div>
+                    <div class="filter-scroll">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="warrior">Warrior</button>
+                        <button class="filter-btn" data-filter="mage">Mage</button>
+                        <button class="filter-btn" data-filter="assassin">Assassin</button>
+                        <button class="filter-btn" data-filter="summoner">Summoner</button>
+                        <button class="filter-btn" data-filter="dragon">Dragon</button>
+                        <button class="filter-btn" data-filter="undead">Undead</button>
+                    </div>
+                    <div class="cards-grid" id="cardsContainer"></div>
+                </section>
+
+                <section class="app-card lore-block" id="lore">
+                    <div class="section-header small">
+                        <div>
+                            <h2>Lore</h2>
+                            <p>The story behind your campaign.</p>
+                        </div>
+                    </div>
+                    <div class="lore-card-small">
+                        <img src="../assets/images/backgrounds/lore-bg.png" alt="Lore Background">
+                        <div class="lore-copy">
+                            <h3>The Eternal Conflict</h3>
+                            <p>Magic and technology collide in CARDLORE. The Dragon Lords reign above neon skies while undead legions rise from corrupted servers.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="app-card news-block" id="news">
+                    <div class="section-header small">
+                        <div>
+                            <h2>Latest News</h2>
+                            <p>Stay ahead of every battle.</p>
+                        </div>
+                    </div>
+                    <div class="news-list">
+                        <article class="news-item">
+                            <img src="../assets/images/news/news1.png" alt="News 1">
+                            <div>
+                                <span class="news-badge">Update</span>
+                                <h3>New Card Pack Released</h3>
+                                <p>Discover the latest expansion with powerful new cards and mechanics.</p>
+                            </div>
+                        </article>
+                        <article class="news-item">
+                            <img src="../assets/images/news/news2.png" alt="News 2">
+                            <div>
+                                <span class="news-badge">Event</span>
+                                <h3>Tournament Season Begins</h3>
+                                <p>Join the competitive scene and climb the ranks in our new season.</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="app-card community-block" id="community">
+                    <div class="section-header small">
+                        <div>
+                            <h2>Community</h2>
+                            <p>Connect with your guild, allies, and rivals.</p>
+                        </div>
+                    </div>
+                    <div class="community-grid">
+                        <div class="community-card">
+                            <h3>Guild Chat</h3>
+                            <p>Share tactics, request cards, and organize raids with your guild.</p>
+                        </div>
+                        <div class="community-card">
+                            <h3>Leaderboard</h3>
+                            <p>Track top players and see where your team stands in the rankings.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="app-card profile-block" id="profile">
+                    <div class="section-header small">
+                        <div>
+                            <h2>Me</h2>
+                            <p>Your account summary and progress.</p>
+                        </div>
+                    </div>
+                    <div class="profile-grid">
+                        <div class="profile-card">
+                            <span class="profile-label">Player</span>
+                            <strong>EmberChampion</strong>
+                        </div>
+                        <div class="profile-card">
+                            <span class="profile-label">Level</span>
+                            <strong>24</strong>
+                        </div>
+                        <div class="profile-card">
+                            <span class="profile-label">Deck Power</span>
+                            <strong>4982</strong>
+                        </div>
+                        <div class="profile-card">
+                            <span class="profile-label">Achievement</span>
+                            <strong>Card Master</strong>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="app-card download-block" id="download">
+                    <div class="section-header small">
+                        <div>
+                            <h2>Join the Battle</h2>
+                            <p>Install the app and connect with the realm.</p>
+                        </div>
+                    </div>
+                    <div class="download-grid">
+                        <button class="download-btn">Windows</button>
+                        <button class="download-btn">Mac</button>
+                        <button class="download-btn">Mobile</button>
+                    </div>
+                    <div class="newsletter app-newsletter">
+                        <h3>Stay Updated</h3>
+                        <input type="email" placeholder="Enter your email" id="emailInput">
+                        <button id="subscribeBtn">Subscribe</button>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="app-nav-bar">
+                <button class="app-nav-btn active" data-target="news">Messages</button>
+                <button class="app-nav-btn" data-target="cards">Cards</button>
+                <button class="app-nav-btn" data-target="community">Community</button>
+                <button class="app-nav-btn" data-target="profile">Me</button>
+            </footer>
+        </div>
+    </div>
+
+    <div class="modal" id="cardModal">
+        <div class="modal-backdrop" id="cardModalBackdrop"></div>
+        <div class="modal-content card-detail-modal">
+            <div class="card-detail">
+                <img id="cardDetailImage" src="" alt="">
+                <div class="card-info">
+                    <h3 id="cardDetailTitle"></h3>
+                    <p id="cardDetailDesc"></p>
+                    <div class="card-stats">
+                        <span id="cardRarity"></span>
+                        <span id="cardClass"></span>
+                    </div>
+                </div>
+            </div>
+            <button class="modal-close" id="cardModalClose">&times;</button>
+        </div>
+    </div>
+
+    <div class="modal" id="subscribeModal">
+        <div class="modal-backdrop" id="subscribeModalBackdrop"></div>
+        <div class="modal-content subscribe-modal">
+            <h3>Pre-order Successful!</h3>
+            <p>Thank you for joining CARDLORE. Check your email for confirmation.</p>
+            <button id="subscribeModalClose">Close</button>
+        </div>
+    </div>
+
+    <div class="modal" id="loginModal">
+        <div class="modal-backdrop" id="loginModalBackdrop"></div>
+        <div class="modal-content login-modal-content">
+            <div class="login-header">
+                <img src="../assets/logo/logo.png" alt="Logo" class="login-logo">
+                <h2>Log In</h2>
+            </div>
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label for="userInput">ID:</label>
+                    <input type="text" id="userInput" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="login-btn">Log In</button>
+            </form>
+            <div class="login-links">
+                <a href="#" id="joinMembership">Join Membership</a>
+                <a href="#" id="forgotPassword">Forgot Password</a>
+                <a href="#" id="forgotAccount">Forgot Account</a>
+            </div>
+            <button class="modal-close" id="loginModalClose">&times;</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

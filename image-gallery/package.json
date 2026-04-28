@@ -1,0 +1,22 @@
+{
+  "name": "game-ip-gallery",
+  "version": "1.0.0",
+  "description": "一个展示游戏IP主题图片的现代化网站",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "serve": "npx http-server"
+  },
+  "keywords": [
+    "gallery",
+    "game",
+    "ip",
+    "responsive"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
